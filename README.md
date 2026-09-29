@@ -51,18 +51,18 @@ Your vault is designed around local protection, understandable recovery choices 
 
 <table>
   <tr>
-    <td width="33%"><img src="assets/screenshots/en/01-dashboard.png" alt="Password Book dashboard and Vault Pulse" /></td>
-    <td width="33%"><img src="assets/screenshots/en/02-vault.png" alt="Encrypted vault grouped by record type" /></td>
-    <td width="33%"><img src="assets/screenshots/en/03-private-fields.png" alt="Record detail with masked private fields" /></td>
+    <td width="33%"><img src="assets/screenshots/en/01-one-secure-vault.png" alt="One secure vault for your important records" /></td>
+    <td width="33%"><img src="assets/screenshots/en/02-every-record-every-detail.png" alt="Detailed records for the information you need to keep" /></td>
+    <td width="33%"><img src="assets/screenshots/en/03-create-strong-passwords.png" alt="Create strong passwords in Password Book" /></td>
   </tr>
   <tr>
-    <td width="33%"><img src="assets/screenshots/en/04-security-center.png" alt="On-device Security Center checks" /></td>
-    <td width="33%"><img src="assets/screenshots/en/05-encrypted-backup.png" alt="Encrypted Backup Center" /></td>
-    <td width="33%"><img src="assets/screenshots/en/06-trusted-devices.png" alt="QR-assisted verified device network" /></td>
+    <td width="33%"><img src="assets/screenshots/en/04-see-your-security-status.png" alt="See your vault's security status" /></td>
+    <td width="33%"><img src="assets/screenshots/en/05-backup-and-recovery.png" alt="Backup and recovery options" /></td>
+    <td width="33%"><img src="assets/screenshots/en/06-share-securely.png" alt="Share records securely" /></td>
   </tr>
   <tr>
-    <td width="33%"><img src="assets/screenshots/en/07-premium.png" alt="Password Book Premium features" /></td>
-    <td width="33%"></td>
+    <td width="33%"><img src="assets/screenshots/en/07-sync-trusted-devices.png" alt="Sync with trusted devices" /></td>
+    <td width="33%"><img src="assets/screenshots/en/08-restore-deleted-records.png" alt="Restore deleted records" /></td>
     <td width="33%"></td>
   </tr>
 </table>
