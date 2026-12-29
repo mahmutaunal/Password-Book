@@ -108,25 +108,26 @@
   </style>
 </head>
 <body>
-<a class="skip" href="#content">İçeriğe geç / Skip to content</a>
+<a class="skip" href="#content">İçeriğe geç / Skip to content / Zum Inhalt</a>
 <div class="page">
   <header class="hero">
     <div class="brand">
       <div class="mark" aria-hidden="true">PB</div>
       <div>
         <h1>Parola Defteri / Password Book</h1>
-        <p class="subtitle">Gizlilik Politikası / Privacy Policy</p>
+        <p class="subtitle">Gizlilik Politikası / Privacy Policy / Datenschutzerklärung</p>
       </div>
     </div>
     <p class="meta">
-      <strong>Yürürlük ve son güncelleme / Effective and last updated:</strong> 26 Aralık 2026 / December 26, 2026<br>
-      <strong>Geliştirici / Developer:</strong> AlpWare Studio<br>
-      <strong>Android paket adı / Android package:</strong> com.mahmutalperenunal.passwordsbook<br>
-      <strong>iPhone ve iPad paket kimliği / iPhone and iPad bundle ID:</strong> com.mahmutalperenunal.passwordsbook
+      <strong>Yürürlük ve son güncelleme / Effective and last updated / Gültig ab und zuletzt aktualisiert:</strong> 26 Aralık 2026 / December 26, 2026 / 26. Dezember 2026<br>
+      <strong>Geliştirici / Developer / Entwickler:</strong> AlpWare Studio<br>
+      <strong>Android paket adı / Android package / Android-Paketname:</strong> com.mahmutalperenunal.passwordsbook<br>
+      <strong>iPhone ve iPad paket kimliği / iPhone and iPad bundle ID / Bundle-ID für iPhone und iPad:</strong> com.mahmutalperenunal.passwordsbook
     </p>
-    <nav aria-label="Dil seçimi / Language selection">
+    <nav aria-label="Dil seçimi / Language selection / Sprachauswahl">
       <a href="#turkce" lang="tr">Türkçe</a>
       <a href="#english" lang="en">English</a>
+      <a href="#deutsch" lang="de">Deutsch</a>
     </nav>
   </header>
 
@@ -322,6 +323,103 @@
         <li><strong>Clipboard:</strong> Secret values copied by the app are not passed to your other Apple devices and leave the clipboard after the time you choose.</li>
         <li><strong>Deletion:</strong> Removing the app deletes the vault, its attachments, and backups in the app's own folder. iOS may keep some Keychain entries after removal; they cannot bring back the deleted vault, and the app clears them when it is installed and opened again. Backups in other folders you chose, and encrypted files in Google Drive or WebDAV, remain until you delete them.</li>
         <li><strong>Permissions and device security:</strong> You can revoke permissions in iOS Settings at any time. The app does not run on devices whose protection has been weakened by a jailbreak.</li>
+      </ul>
+    </section>
+
+    <section id="deutsch" lang="de" aria-labelledby="deutsch-title">
+      <h2 id="deutsch-title">Datenschutzerklärung — Deutsch</h2>
+
+      <h3>1. Geltungsbereich und Grundprinzip</h3>
+      <p>Diese Datenschutzerklärung erläutert, wie Informationen verarbeitet werden, wenn Sie die von AlpWare Studio angebotenen Password-Book-Apps für Android, iPhone und iPad verwenden. Password Book ist ein offline nutzbarer Passwortmanager, der Daten vorrangig lokal speichert. AlpWare Studio betreibt weder Benutzerkonten noch eine Tresordatenbank oder einen verpflichtenden Cloud-Sync-Server, der Ihre lesbaren Tresorinhalte erhält.</p>
+      <div class="summary" aria-label="Datenschutz im Überblick">
+        <div><strong>Lokal zuerst</strong>Ihr Tresor bleibt standardmäßig auf Ihrem Gerät.</div>
+        <div><strong>Verschlüsselt</strong>Sensible Einträge und geschützte Metadaten werden verschlüsselt.</div>
+        <div><strong>Werbefrei</strong>Die App enthält weder Werbung noch ein Werbe-SDK.</div>
+      </div>
+      <div class="notice"><strong>Wichtig:</strong> Premium schaltet optionale erweiterte Funktionen frei; es ist kein Produkt zum Entfernen von Werbung. Password Book verkauft keine Tresordaten und erstellt keine Werbeprofile.</div>
+      <div class="notice"><strong>iPhone und iPad:</strong> Diese Datenschutzerklärung gilt vollständig für beide Plattformen. <a href="#deutsch-ios">Abschnitt 14</a> erläutert, was auf iPhone und iPad an die Stelle der Angaben tritt, die nur Android oder Google Play betreffen. Bei Abweichungen gilt für iPhone und iPad Abschnitt 14.</div>
+
+      <h3>2. Auf Ihrem Gerät verarbeitete und gespeicherte Informationen</h3>
+      <p>Je nachdem, welche Funktionen Sie verwenden, können folgende Informationen lokal verarbeitet oder gespeichert werden:</p>
+      <ul>
+        <li>Tresoreinträge wie Benutzernamen, Passwörter, Karten, Ausweisdaten, sichere Notizen, WLAN-Daten, Lizenzschlüssel und eigene Felder;</li>
+        <li>Kategorien, Tags, Favoriten, Tresorprofile, Eintragsverlauf, Papierkorb und Sicherheitsbefunde;</li>
+        <li>Anhänge, komprimierte Vorschauen, lokal indexierter Text aus Anhängen und zugehörige Metadaten;</li>
+        <li>App-Einstellungen, Biometriestatus, Wiederherstellungskonfiguration, Identitäten vertrauenswürdiger Geräte, Sync- und Übertragungsverlauf sowie Backup-Einstellungen.</li>
+      </ul>
+      <p>Password Book verwendet authentifizierte AES-GCM-Verschlüsselung, passwortbasierte Schlüsselableitung, einen separaten Tresorschlüssel und durch den Android Keystore gestützten Schutz. Die optionale biometrische Authentifizierung wird von Android durchgeführt; Password Book erhält und speichert keine Vorlage Ihres Fingerabdrucks oder Gesichts.</p>
+
+      <h3>3. Master-Passwort, Wiederherstellung und Upgrade von V1</h3>
+      <p>Ihr Master-Passwort wird nicht an AlpWare Studio gesendet. Das optionale Wiederherstellungscenter kann eine lokale Wiederherstellung über die Biometrie des Geräts, ein Offline-Wiederherstellungs-Kit oder ein zuvor autorisiertes vertrauenswürdiges Gerät ermöglichen. Diese Methoden funktionieren nur, wenn Sie sie vorher eingerichtet haben; AlpWare Studio besitzt keine Hintertür, mit der sich Ihr Tresor öffnen ließe.</p>
+      <p>Beim Upgrade von V1 auf V2 werden alte Einträge lokal entschlüsselt, im neuen Tresorformat geschützt und überprüft. Die ursprüngliche Migrationsquelle wird erst entfernt, wenn die verfügbaren Einträge und Anhänge die Überprüfung bestanden haben. Berechtigte Nutzer, die die Biometrie in V1 ausdrücklich aktiviert hatten, können erst dann ein neues Master-Passwort erstellen, wenn ihnen eine starke biometrische Prüfung durch Android eine kurzlebige, einmalige lokale Autorisierung erteilt hat. Dabei werden weder biometrische Vorlagen noch Tresorinhalte an AlpWare Studio gesendet.</p>
+
+      <h3>4. Backups, Exporte und Dateien</h3>
+      <p>Manuelle und automatische Backups sind optional. Backups werden an einem Ort gespeichert, den Sie in der Ordnerauswahl von Android festlegen; portable Backups werden vor dem Speichern verschlüsselt. Während ein Backup oder eine Wiederherstellung im Hintergrund läuft, kann Android eine Fortschrittsbenachrichtigung anzeigen. Für den Schutz der Backup-Passwörter und der exportierten Dateien sind Sie selbst verantwortlich.</p>
+      <p>Wenn Sie Informationen ausdrücklich exportieren, herunterladen oder teilen, kann die von Ihnen gewählte Ziel-App oder der Speicheranbieter sie nach eigenen Datenschutzbestimmungen verarbeiten. Lesbare CSV-, JSON- oder PDF-Exporte, die – sofern angeboten – nach einer Authentifizierung erstellt werden, sind möglicherweise nicht verschlüsselt und können Tresorwerte enthalten.</p>
+
+      <h3>5. Anhänge, Kamera, Scannen, Sprache und automatisches Ausfüllen</h3>
+      <ul>
+        <li>Kamera-, Galerie-, Dokument-, QR-/Barcode-, NFC- und OCR-Funktionen werden nur ausgeführt, nachdem Sie sie gestartet haben. Die Texterkennung und die Verarbeitung von Anhangsvorschauen durch die App erfolgen auf dem Gerät.</li>
+        <li>Die Spracheingabe öffnet einen Spracherkennungsanbieter von Android. Je nach Gerät und Anbieter kann der Ton gemäß dessen Richtlinie lokal oder auf entfernten Servern verarbeitet werden. Password Book erhält nur den zurückgegebenen Text und fordert selbst keine dauerhafte Mikrofonberechtigung an.</li>
+        <li>Das automatische Ausfüllen unter Android funktioniert nur, nachdem Sie den Dienst in den Systemeinstellungen aktiviert haben. Die App untersucht den Aufbau unterstützter Formulare, um passende Einträge anzubieten; das Speichern oder Aktualisieren eines Eintrags erfordert Ihre Zustimmung.</li>
+      </ul>
+
+      <h3>6. Vertrauenswürdige Geräte, direkte Übertragung und Sync</h3>
+      <p>Für das Koppeln von Geräten und für bewusst gestartete Übertragungen können Nearby Connections der Google Play-Dienste, Bluetooth, lokales WLAN sowie per QR-Code oder NFC ausgetauschte Startinformationen verwendet werden. Übertragene Inhalte werden verschlüsselt und authentifiziert. Der vertrauenswürdige Sync kann zuvor verifizierte Geräte im selben lokalen Netzwerk finden und Änderungen direkt austauschen. Der automatische lokale Sync läuft nur, nachdem Sie ihn aktiviert haben, zeigt eine Vordergrundbenachrichtigung an, weist nicht verifizierte Geräteschlüssel zurück und liest keinen gesperrten Tresor.</p>
+      <p>Premium-Nutzer können optional einen HTTPS-WebDAV-Anbieter einrichten, der unter ihrer eigenen Kontrolle steht. Diese Funktion ist standardmäßig ausgeschaltet. Hochgeladen werden ausschließlich Pakete, die auf dem Gerät verschlüsselt und authentifiziert wurden. Serveradresse und Zugangsdaten werden lokal mit dem Android Keystore geschützt und nicht an AlpWare Studio gesendet. Zusätzlich gilt die Datenschutzerklärung des von Ihnen gewählten WebDAV-Anbieters.</p>
+      <p>Stattdessen können Premium-Nutzer Google Drive verbinden. Password Book fordert nur den Berechtigungsumfang <code>drive.appdata</code> sowie den Standardumfang <code>userinfo.email</code> an, der nötig ist, um das ausgewählte Konto lokal zu erkennen. Der Drive-Zugriff dient dazu, die eigenen verschlüsselten Sync-Objekte der App in ihrem verborgenen privaten Google-Drive-Ordner zu erstellen, zu finden, herunterzuladen, zu aktualisieren und – auf Ihren Wunsch – zu löschen. Ihre anderen Drive-Dateien kann die App nicht sehen. Die E-Mail-Adresse des Google-Kontos kann ausschließlich zur Erkennung des ausgewählten Kontos auf dem Gerät gespeichert werden; das kurzlebige OAuth-Zugriffstoken wird von Password Book nicht dauerhaft gespeichert und nicht an AlpWare Studio gesendet. Mit einem Google-Konto allein lässt sich der Tresor nicht entschlüsseln.</p>
+      <p>Von Google-APIs erhaltene Informationen werden nur verwendet, um den für Nutzer sichtbaren persönlichen Cloud-Sync bereitzustellen und abzusichern. Sie werden nicht für Werbung, Profilbildung oder Datenhandel verwendet, nicht an AlpWare Studio übertragen und nicht an Dritte weitergegeben, mit Ausnahme der Verarbeitung durch Google, die für den gewünschten Sync erforderlich ist. Diese Nutzung entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+
+      <h3>7. Firebase-Diagnose, Analyse und App-Sicherheit</h3>
+      <p>Veröffentlichte Versionen können Firebase Analytics, Firebase Crashlytics, Firebase Installations/Sessions und Firebase App Check mit Play Integrity verwenden. Diese Google-Dienste können App-Interaktionen, Ereignisse im Zusammenhang mit Premium-Käufen, App- und Installationskennungen, Absturzprotokolle, Diagnosedaten, Geräte- und Betriebssysteminformationen sowie Integritätssignale verarbeiten. Zwecke sind die Analyse der Zuverlässigkeit, die Produktverbesserung, die Verhinderung von Betrug und Missbrauch sowie die App-Sicherheit.</p>
+      <p>Entschlüsselte Tresorwerte, Inhalte von Anhängen, das Master-Passwort, Backup-Passwörter und Wiederherstellungscodes werden nicht absichtlich in Analyse- oder Absturzereignisse aufgenommen. Die Erfassung der Werbe-ID und Signale zur Personalisierung von Werbung sind deaktiviert; die zugehörigen Android-Werbeberechtigungen wurden aus dem Manifest entfernt. Für von Google verarbeitete Informationen gelten die Bedingungen, Einstellungsmöglichkeiten und Aufbewahrungspraktiken von Google.</p>
+
+      <h3>8. Google Play und Käufe</h3>
+      <p>Google Play verarbeitet Premium-Käufe und deren Wiederherstellung, In-App-Updates und In-App-Bewertungen. Password Book kann den für diese Funktionen nötigen Produkt-, Transaktions- und Berechtigungsstatus erhalten, erhält oder speichert jedoch keine Zahlungskartendaten. Die Google Play-Dienste können bei Bedarf optionale Scannerkomponenten herunterladen.</p>
+
+      <h3>9. Berechtigungen</h3>
+      <ul>
+        <li><strong>Internet und Netzwerkstatus:</strong> Firebase/App Check, Google Play Billing, Updates und Bewertungen, optional Google Drive/WebDAV sowie unterstützte Google Play-Dienste.</li>
+        <li><strong>Benachrichtigungen und Vordergrunddienste:</strong> Fortschritt von Backup und Wiederherstellung im Hintergrund sowie optionaler Geräte-Sync.</li>
+        <li><strong>Kamera:</strong> Scannen von QR-Codes und Barcodes sowie Hinzufügen von Einträgen mit der Kamera.</li>
+        <li><strong>NFC:</strong> Koppeln, Übertragen oder Erfassen per NFC auf unterstützten Geräten.</li>
+        <li><strong>Bluetooth, Geräte in der Nähe, WLAN und lokales Netzwerk:</strong> verifiziertes Koppeln und direkte verschlüsselte Übertragung. Ältere Android-Versionen bezeichnen die Berechtigung zur Suche nach Geräten in der Nähe möglicherweise als „Standort“; Password Book verwendet sie nicht, um Ihren Standort zu ermitteln oder zu speichern.</li>
+        <li><strong>Dateien und Ordner:</strong> Der Zugriff ist auf Elemente und Orte beschränkt, die Sie ausdrücklich in der Systemauswahl von Android auswählen.</li>
+      </ul>
+
+      <h3>10. Speicherung und Löschung</h3>
+      <p>Tresordaten bleiben auf Ihrem Gerät, bis Sie sie löschen, die App-Daten löschen oder die App deinstallieren. Gelöschte Einträge können bis zu 30 Tage im Papierkorb wiederherstellbar bleiben, sofern sie nicht vorher wiederhergestellt oder endgültig gelöscht werden. Backup-, Freigabe- und Exportdateien bleiben am Zielort, bis Sie sie löschen. Beim Trennen von WebDAV werden die lokalen Zugangsdaten entfernt; bereits beim Anbieter gespeicherte verschlüsselte Dateien werden dabei möglicherweise nicht gelöscht. Beim Trennen von Google Drive wird der OAuth-Zugriff der App widerrufen; außerdem können Sie das verschlüsselte Drive-Objekt des aktiven Tresors in der App endgültig löschen.</p>
+      <p>Für die Aufbewahrung und Löschung der von Firebase und Google Play verarbeiteten Informationen gelten die Einstellungen und Richtlinien der jeweiligen Google-Dienste. Die Android-Systemsicherung der privaten App-Daten von Password Book ist deaktiviert.</p>
+
+      <h3>11. Weitergabe, Verkauf, Grenzen der Sicherheit und gesetzliche Pflichten</h3>
+      <p>AlpWare Studio verkauft keine Tresorinhalte, verwendet sie nicht für Werbung und gibt sie nicht an Datenhändler weiter. Informationen können von den oben genannten Anbietern verarbeitet werden, um die App bereitzustellen und abzusichern, oder von einem Ziel, das Sie ausdrücklich auswählen. AlpWare Studio kann die begrenzten Informationen, die dem Unternehmen vorliegen, offenlegen, wenn geltendes Recht dies verlangt; da Daten vorrangig lokal gespeichert werden, verfügt das Unternehmen normalerweise nicht über Ihre Tresorinhalte.</p>
+      <p>Gerootete oder anderweitig kompromittierte Geräte können die Sicherheitsgrenze von Android schwächen; die App kann den Betrieb auf solchen Geräten blockieren. Keine Schutzmaßnahme kann alle Risiken beseitigen, nachdem ein Gerät kompromittiert oder ein Master-Passwort, ein Wiederherstellungscode, ein Verifizierungscode oder ein lesbarer Export offengelegt wurde.</p>
+
+      <h3>12. Datenschutz für Kinder</h3>
+      <p>Password Book richtet sich nicht an Kinder und ist nicht speziell für die Nutzung durch Kinder konzipiert.</p>
+
+      <h3>13. Ihre Wahlmöglichkeiten, Anfragen und Kontakt</h3>
+      <p>Sie können auf optionale Funktionen verzichten, Berechtigungen in den Android-Einstellungen widerrufen, Biometrie oder Sync deaktivieren, vertrauenswürdige Geräte entfernen, lokale Einträge löschen oder die App deinstallieren. AlpWare Studio kann lokale Tresorinhalte, über die es nicht verfügt, nicht aus der Ferne löschen; diese Daten verwalten Sie selbst in der App oder in den Android-Einstellungen.</p>
+      <p>Bei Fragen oder Anfragen zum Datenschutz schreiben Sie an <a href="mailto:mahmutalperenunal@gmail.com">mahmutalperenunal@gmail.com</a> oder besuchen Sie <a href="https://www.alpwarestudio.com" rel="noopener noreferrer">AlpWare Studio</a>.</p>
+      <p>Diese Datenschutzerklärung kann aktualisiert werden, wenn sich die App, die Dienste oder die geltenden Anforderungen ändern. Das aktuelle Datum steht oben auf dieser Seite.</p>
+
+      <h3 id="deutsch-ios">14. App für iPhone und iPad</h3>
+      <p>Dieser Abschnitt erläutert, was in der Version für iPhone und iPad anders ist.</p>
+      <ul>
+        <li><strong>Tresor und Schlüssel:</strong> Der Tresor liegt verschlüsselt im eigenen, von iOS geschützten Speicherbereich der App. Gerätegebundene Schlüssel werden durch den iOS-Schlüsselbund und die Secure Enclave geschützt und nicht auf andere Geräte übertragen. Tresordateien sind von iCloud- und Computer-Backups ausgeschlossen.</li>
+        <li><strong>Face ID und Touch ID:</strong> Die Prüfung übernimmt iOS. Die App erhält nur das Ergebnis und erhält oder speichert keine Gesichts- oder Fingerabdruckdaten.</li>
+        <li><strong>AutoFill:</strong> AutoFill funktioniert nur, nachdem Sie es in den iOS-Einstellungen eingeschaltet haben. Eine verschlüsselte Kopie Ihrer Anmeldedaten wird auf Ihrem Gerät mit der AutoFill-Erweiterung der App geteilt und mit Face ID oder Touch ID entsperrt. Für die Vorschläge über der Tastatur erhält iOS nur die Website und den Benutzernamen, niemals das Passwort. Die Erweiterung enthält weder Firebase noch andere Analysewerkzeuge. Nachdem Sie AutoFill ausgeschaltet haben, wird diese Kopie beim nächsten Öffnen der App gelöscht.</li>
+        <li><strong>Spracheingabe:</strong> Die Spracheingabe läuft nur, wenn Sie sie starten und die Erlaubnis erteilen. Gesprochenes wird auf dem Gerät in Text umgewandelt, sofern Ihr Gerät und Ihre Sprache dies unterstützen; andernfalls kann der Spracherkennungsdienst von Apple es verarbeiten. Password Book speichert den Ton nicht.</li>
+        <li><strong>Kamera, Fotos und Dateien:</strong> Die Kamera wird zum Scannen von Codes und zum Hinzufügen von Fotos verwendet. Die App kann nur auf Fotos, Dateien und Ordner zugreifen, die Sie in den Systemansichten auswählen. Die Texterkennung läuft auf dem Gerät. Die Version für iPhone und iPad verwendet weder NFC noch Bluetooth.</li>
+        <li><strong>Backups:</strong> Backups werden vor dem Speichern verschlüsselt. Sofern Sie keinen anderen Ordner wählen, werden sie im Password-Book-Ordner der App „Dateien“ gespeichert. Ist das Geräte-Backup eingeschaltet, kann dieser Ordner in Ihrem iCloud- oder Computer-Backup enthalten sein. <strong>Er wird gelöscht, wenn Sie die App entfernen.</strong></li>
+        <li><strong>Vertrauenswürdige Geräte:</strong> Koppeln, Übertragen und lokaler Sync erfolgen direkt zwischen Geräten im selben lokalen Netzwerk und Ende-zu-Ende-verschlüsselt. iOS fragt dafür nach der Berechtigung für das lokale Netzwerk. Der automatische lokale Sync läuft nur, nachdem Sie ihn aktiviert haben, während die App verwendet wird und der Tresor entsperrt ist.</li>
+        <li><strong>Google Drive und WebDAV:</strong> Hochgeladen werden nur Sync-Pakete, die auf dem Gerät verschlüsselt wurden. Die Google-Anmeldung findet auf der eigenen Seite von Google statt; Ihr Passwort sehen wir nie. Die Version für iPhone und iPad fordert nur den Berechtigungsumfang <code>drive.appdata</code> an und kann die E-Mail-Adresse des verbundenen Kontos auf dem Gerät speichern, um sie Ihnen anzuzeigen. Das Aktualisierungstoken, das Google zur Aufrechterhaltung der Verbindung ausstellt, und Ihre WebDAV-Daten werden nur auf diesem Gerät im Schlüsselbund gespeichert und nicht an AlpWare Studio gesendet. Wenn Sie Google Drive trennen, wird das Token vom Gerät gelöscht und Google um dessen Widerruf gebeten.</li>
+        <li><strong>Firebase:</strong> Firebase läuft nur, wenn Sie es erlauben. Die App fragt beim ersten Öffnen. Sie können Ihre Erlaubnis jederzeit in den Einstellungen unter „Datenschutz“ widerrufen; eine Ablehnung schränkt keine Funktion ein. Wenn Sie es erlauben, verwendet die veröffentlichte Version Firebase Analytics, Crashlytics, Installations/Sessions und App Check, das mit dem Dienst App Attest von Apple arbeitet. Diese Dienste können App-Interaktionen, Premium-Kaufereignisse, eine Installationskennung, Absturz- und Diagnoseinformationen, Geräte- und Betriebssysteminformationen sowie eine aus der IP-Adresse abgeleitete ungefähre Region verarbeiten. Die App verwendet die Werbekennung nicht, verfolgt Sie nicht über andere Apps oder Websites hinweg und sendet keine Tresorinhalte an diese Dienste.</li>
+        <li><strong>App Store und Käufe:</strong> Apple verarbeitet Käufe, Wiederherstellungen und Bewertungen. Die App kann Produkt-, Transaktions- und Berechtigungsinformationen erhalten, jedoch keine Zahlungskartendaten. Um nach Updates zu suchen, werden die öffentliche Kennung der App und der Ländercode Ihres Geräts an den App Store gesendet. Für von Apple verarbeitete Informationen gilt die <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Datenschutzrichtlinie von Apple</a>.</li>
+        <li><strong>Mitteilungen:</strong> Mitteilungen sind optional und werden für Backup-Erinnerungen und Ergebnisse auf Ihrem Gerät erstellt.</li>
+        <li><strong>Zwischenablage:</strong> Von der App kopierte geheime Werte werden nicht an Ihre anderen Apple-Geräte weitergegeben und nach der von Ihnen gewählten Zeit aus der Zwischenablage entfernt.</li>
+        <li><strong>Löschung:</strong> Beim Entfernen der App werden der Tresor, seine Anhänge und die Backups im eigenen Ordner der App gelöscht. iOS kann einige Schlüsselbundeinträge nach dem Entfernen behalten; sie können den gelöschten Tresor nicht wiederherstellen, und die App löscht sie, wenn sie erneut installiert und geöffnet wird. Backups in anderen von Ihnen gewählten Ordnern sowie verschlüsselte Dateien in Google Drive oder WebDAV bleiben erhalten, bis Sie sie löschen.</li>
+        <li><strong>Berechtigungen und Gerätesicherheit:</strong> Sie können Berechtigungen jederzeit in den iOS-Einstellungen widerrufen. Die App läuft nicht auf Geräten, deren Schutz durch einen Jailbreak geschwächt wurde.</li>
       </ul>
     </section>
   </main>
